@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RollCollr</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>University Attendance System</h1>
+    
+    <!-- Form to add student attendance -->
+    <form id="attendanceForm">
+      <input type="text" id="studentName" placeholder="Enter Student Name" required>
+      <input type="date" id="attendanceDate" required>
+      <button type="submit">Mark Attendance</button>
+    </form>
+    
+    <!-- Attendance table -->
+    <table id="attendanceTable">
+      <thead>
+        <tr>
+          <th>Student Name</th>
+          <th>Date</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Attendance rows will be added here dynamically -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
